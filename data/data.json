@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-07T09:26:47+00:00",
+  "generated": "2026-12-13T08:47:04+00:00",
   "commit": "cfb8fab2541dc5784690cbc39f23d59e0a5fe561",
-  "count": 876,
+  "count": 877,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -16436,6 +16436,30 @@
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
+      "id": "en-wutheringwaves",
+      "origins_label": "Wuthering Waves Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Wuthering Waves Fandom Wiki",
+          "origin_base_url": "wutheringwaves.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Wuthering_Waves_Wiki"
+        }
+      ],
+      "destination": "Wuthering Waves Wiki",
+      "destination_base_url": "wutheringwaves.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "wutheringwaveswiki.png",
+      "destination_main_page": "Wuthering_Waves",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "tags": [
+        "official"
+      ],
       "language": "EN"
     },
     {
